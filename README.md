@@ -26,7 +26,7 @@ Part 3 of the FlyRank Backend AI Engineering track. A containerized CRUD API bui
 Clone the repository, configure environment variables, and launch the entire stack with a single command:
 
 ```bash
-git clone [https://github.com/Arghachakraborty05/BE-04-Containerize-Your-Stack.git](https://github.com/Arghachakraborty05/BE-04-Containerize-Your-Stack.git)
+git clone https://github.com/Arghachakraborty05/BE-04-Containerize-Your-Stack.git
 cd BE-04-Containerize-Your-Stack
 cp .env.example .env
 docker compose up --build
